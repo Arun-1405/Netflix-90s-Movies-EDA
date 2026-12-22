@@ -20,5 +20,5 @@ Exploratory data analysis (EDA) on Netflix catalog data focused on movies releas
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/netflix-90s-movies-eda.git
+   git clone [https://github.com/](https://github.com/)Arun-1405/netflix-90s-movies-eda.git
    cd netflix-90s-movies-eda
